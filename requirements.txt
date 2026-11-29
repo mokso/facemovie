@@ -1,0 +1,5 @@
+numpy==2.5.5
+opencv-python-headless==5.1.0.95
+python-dotenv==1.2.4
+requests==2.34.2
+mediapipe==1.2.3
