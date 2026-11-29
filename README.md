@@ -55,7 +55,8 @@ Downloaded previews, face data and LLM scores are cached in `cache/`, so reruns 
 python test_facemovie.py
 ```
 
-## Models
+## License
 
-`models/` contains [YuNet](https://github.com/opencv/opencv_zoo/tree/main/models/face_detection_yunet) (MIT)
+[MIT](LICENSE). The bundled models in `models/` keep their own licenses:
+[YuNet](https://github.com/opencv/opencv_zoo/tree/main/models/face_detection_yunet) (MIT)
 and the [MediaPipe Face Landmarker](https://ai.google.dev/edge/mediapipe/solutions/vision/face_landmarker) (Apache 2.0).
