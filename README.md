@@ -10,6 +10,12 @@ aligned so the eyes stay in the same spot, in chronological order, with cross-fa
 - Optional face morphing (MediaPipe face mesh) and a blurred background fill
 - Optional vision-LLM filtering through an OpenAI-compatible endpoint (e.g. LiteLLM)
 
+## Demo
+Harry Potter through the eight films, with face morphing
+
+https://github.com/user-attachments/assets/a303df01-17d7-4147-a7bd-cb2e75045762
+
+
 ## Setup
 
 Requires Python 3.13 and `ffmpeg` on PATH.
